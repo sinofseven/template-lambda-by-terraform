@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 
 [[package]]
@@ -118,15 +118,15 @@ wheels = [
 
 [[package]]
 name = "boto3-stubs"
-version = "1.42.97"
+version = "1.45.7"
 source = { registry = "https://pypi.flatt.tech/simple/" }
 dependencies = [
     { name = "botocore-stubs" },
     { name = "types-s3transfer" },
 ]
-sdist = { url = "https://pypi.flatt.tech/files/packages/2c/36/cf331b6fa18348e5c5a40098f93eb698803db747e4265b0263d60e222c61/boto3_stubs-1.42.97.tar.gz", hash = "sha256:f7f4775b0851ff6db0e3fb097064af6437e4de31b797d874a737104998e028c6", size = 102651, upload-time = "2026-04-27T21:17:57.946Z" }
+sdist = { url = "https://pypi.flatt.tech/files/packages/72/30/edd5e2372c639d3c918ee6785f8b5d1dcbb2be43c0c6a2ebc984f1b26cf9/boto3_stubs-1.45.7.tar.gz", hash = "sha256:f6afb3731150a6f9196d503fb0a8dd00eac6c27dfeef8d52269e65ee535263a0", size = 109754, upload-time = "2026-12-22T23:10:48.288Z" }
 wheels = [
-    { url = "https://pypi.flatt.tech/files/packages/93/35/8298310d1cbaf5dcb7b16073a93a9cb64dc91ec951f32a1cb9e0cacc499b/boto3_stubs-1.42.97-py3-none-any.whl", hash = "sha256:47539eaab612d63b5b828657ee0977237725f7608f19563a2ae7f784042411bc", size = 70666, upload-time = "2026-04-27T21:17:54.87Z" },
+    { url = "https://pypi.flatt.tech/files/packages/c1/ab/ee3fae057903895a5473c4f957e22d39a99e3097203bf9d9080f18d268cd/boto3_stubs-1.45.7-py3-none-any.whl", hash = "sha256:000e6a64e0b880a2ef44100b87aed6041db331f648ab946862715ea78be4f14a", size = 74309, upload-time = "2026-12-22T23:10:44.21Z" },
 ]
 
 [package.optional-dependencies]
@@ -326,11 +326,11 @@ wheels = [
 
 [[package]]
 name = "mypy-boto3-events"
-version = "1.42.3"
+version = "1.45.0"
 source = { registry = "https://pypi.flatt.tech/simple/" }
-sdist = { url = "https://pypi.flatt.tech/files/packages/61/d9/bd1e00bf280d4d79287d8b51ada20379940a4fd58fd685785ac6d7935155/mypy_boto3_events-1.42.3.tar.gz", hash = "sha256:ce8245537442d5b816bcafeb4ec00a4685836e5d7e55e86394633db35f21ec58", size = 33667, upload-time = "2025-12-04T21:02:09.971Z" }
+sdist = { url = "https://pypi.flatt.tech/files/packages/5d/fa/478d66cb2b2dd038ebec675a6c6a719895d83b7d04e9c3674831fc9fba47/mypy_boto3_events-1.45.0.tar.gz", hash = "sha256:ec5a09638a9396542f8a2fdbfdfd8d91ba915e086e349db935ecc62d09e2b41a", size = 34136, upload-time = "2026-12-14T22:04:16.082Z" }
 wheels = [
-    { url = "https://pypi.flatt.tech/files/packages/d3/64/2d38bd863f8c5b2bdc8db4e21d7fd9d4b23940041918c5e863d5d61622af/mypy_boto3_events-1.42.3-py3-none-any.whl", hash = "sha256:b1ed74a02588e6de55087190a5ec4ab9eb3a36ed655c3d3b6337f834492d31b3", size = 37499, upload-time = "2025-12-04T21:02:08.127Z" },
+    { url = "https://pypi.flatt.tech/files/packages/f9/ff/1519669a86619fe8b058c77020868eac280a906a5af88b8419c6302a0671/mypy_boto3_events-1.45.0-py3-none-any.whl", hash = "sha256:a0b1208156c669b0ba969a32c170d61d580454347dae6e685399c38da3cb4d18", size = 38004, upload-time = "2026-12-14T22:04:13.057Z" },
 ]
 
 [[package]]
@@ -582,7 +582,7 @@ dev = [
     { name = "aws-cloudwatch-logs-url", specifier = "==1.0.3" },
     { name = "black", specifier = ">=26.3.1" },
     { name = "boto3", specifier = "==1.42.97" },
-    { name = "boto3-stubs", extras = ["events"], specifier = "==1.42.97" },
+    { name = "boto3-stubs", extras = ["events"], specifier = "==1.45.7" },
     { name = "botocore", specifier = "==1.42.97" },
     { name = "freezegun", specifier = ">=1.5.5" },
     { name = "isort", specifier = ">=8.0.1" },
